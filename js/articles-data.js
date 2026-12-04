@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-03
-// Total articles: 221
+// Last updated: 2026-12-04
+// Total articles: 222
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -15988,6 +15988,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>أهمية التسعير الذكي</h2><p>يعد تسعير المنتجات أحد أهم القرارات الاستراتيجية التي تحدد نجاح مشروعك المالي واستمراريته في السوق المنافسة. التسعير الذكي لا يقتصر على تغطية التكاليف فحسب، بل يعكس القيمة الحقيقية التي يقدمها المنتج للعميل.</p><h2 id='s2'>استراتيجية التكلفة مضافاً إليها الهامش</h2><p>تعتبر هذه الطريقة الأبسط والأكثر شيوعاً بين الشركات الناشئة، حيث يتم حساب جميع تكاليف الإنتاج والتشغيل ثم إضافة هامش ربح محدد. تساعدك هذه القاعدة على ضمان عدم بيع المنتجات بأقل من تكلفتها الفعلية.</p><h2 id='s3'>التسعير بناءً على القيمة</h2><p>تركز هذه الاستراتيجية على القيمة الإدراكية للمنتج في نظر العميل بدلاً من التكلفة وحدها، مما يتيح لك فرض أسعار أعلى إذا كانت المنفعة المقدمة فريدة. تتطلب هذه الطريقة فهماً عميقاً لسلوك المستهلك والقدرة الشرائية في السوق المستهدف.</p><h2 id='s4'>مراجعة وتعديل الأسعار دورياً</h2><p>سوق العمل متغير باستمرار، لذا يجب عليك مراجعة سياسة التسعير بانتظام لمواكبة التضخم وتغيرات تكاليف المواد الخام. التحديث المدروس للأسعار يحمي هوامش ربحك ويضمن استدامة أعمالك على المدى الطويل.</p>",
     "contentEn": "<h2 id='s1'>The Importance of Smart Pricing</h2><p>Product pricing is one of the most critical strategic decisions that determines your financial success and continuity in a competitive market. Smart pricing is not just about covering costs, but reflects the true value the product delivers to the customer.</p><h2 id='s2'>Cost-Plus Pricing Strategy</h2><p>This method is the simplest and most common among startups, where all production and operational costs are calculated and a specific profit margin is added. This rule helps ensure you do not sell products below their actual cost.</p><h2 id='s3'>Value-Based Pricing</h2><p>This strategy focuses on the perceived value of the product to the customer rather than cost alone, allowing you to charge higher prices if the offered benefit is unique. This method requires a deep understanding of consumer behavior and purchasing power in the target market.</p><h2 id='s4'>Regular Price Review and Adjustment</h2><p>The business market is constantly changing, so you must review your pricing policy regularly to keep up with inflation and changes in raw material costs. Thoughtful price updates protect your profit margins and ensure long-term business sustainability.</p>"
+  },
+  {
+    "id": 222,
+    "slug": "index-funds-the-simplest-way-to-invest",
+    "title": "صناديق المؤشرات: أبسط طريقة للاستثمار",
+    "titleEn": "Index Funds: The Simplest Way to Invest",
+    "summary": "تعتبر صناديق المؤشرات الخيار الأبسط والأكثر ذكاءً للمستثمرين المبتدئين الراغبين في بناء ثروة طويلة الأجل بأقل جهد ممكن.",
+    "summaryEn": "Index funds are considered the simplest and smartest choice for beginner investors wanting to build long-term wealth with minimal effort.",
+    "excerpt": "تعرف على كيفية تحقيق عوائد مالية ممتازة من خلال الاستثمار في صناديق المؤشرات بخطوات بسيطة وآمنة.",
+    "excerptEn": "Learn how to achieve excellent financial returns by investing in index funds through simple and safe steps.",
+    "category": "الأسهم",
+    "categoryEn": "Stocks",
+    "categoryIcon": "📈",
+    "author": "محمد العمري",
+    "authorEn": "Mohammed Al-Omari",
+    "authorInitial": "M",
+    "date": "4 ديسمبر 2026",
+    "dateEn": "December 4, 2026",
+    "dateISO": "2026-12-04",
+    "readTime": "12",
+    "views": "5167",
+    "emoji": "📈",
+    "gradient": "linear-gradient(135deg,#0A1628,#112244)",
+    "image": "images/article222.jpg",
+    "featured": false,
+    "breadcrumb": "الأسهم",
+    "breadcrumbEn": "Stocks",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "ما هي صناديق المؤشرات؟"
+      },
+      {
+        "id": "s2",
+        "text": "لماذا تعد الخيار الأبسط للمستثمرين؟"
+      },
+      {
+        "id": "s3",
+        "text": "انخفاض الرسوم وميزاتها الكبرى"
+      },
+      {
+        "id": "s4",
+        "text": "كيف تبدأ الاستثمار فيها اليوم؟"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "What are Index Funds?"
+      },
+      {
+        "id": "s2",
+        "text": "Why Are They the Simplest Choice for Investors?"
+      },
+      {
+        "id": "s3",
+        "text": "Low Fees and Major Benefits"
+      },
+      {
+        "id": "s4",
+        "text": "How to Start Investing in Them Today?"
+      }
+    ],
+    "related": [
+      134
+    ],
+    "content": "<h2 id='s1'>ما هي صناديق المؤشرات؟</h2><p>صناديق المؤشرات هي أدوات استثمارية تتبع مؤشراً سوقياً معيناً مثل مؤشر الأسهم الشهير، مما يتيح لك شراء سلة متنوعة من الشركات دفعة واحدة. هذه الصناديق تلغي الحاجة لاختيار الأسهم الفردية وتوفر تنوعاً فورياً يحمي محفظتك من التقلبات الحادة.</p><h2 id='s2'>لماذا تعد الخيار الأبسط للمستثمرين؟</h2><p>تتميز هذه الصناديق بالبساطة لأنها لا تتطلب مراقبة مستمرة لسوق الأسهم أو تحليلاً معقداً للشركات. بمجرد استثمار أموالك، يتولى الصندوق إدارة المحفظة نيابة عنك بناءً على أداء المؤشر المستهدف.</p><h2 id='s3'>انخفاض الرسوم وميزاتها الكبرى</h2><p>تتمتع صناديق المؤشرات برسوم إدارية منخفضة للغاية مقارنة بالصناديق المدارة نشطاً، مما يعني احتفاظك بالنسبة الأكبر من أرباحك. هذا التوفير في التكاليف يلعب دوراً محورياً في تعظيم عوائدك على المدى الطويل.</p><h2 id='s4'>كيف تبدأ الاستثمار فيها اليوم؟</h2><p>للبدء، قم بفتح حساب لدى وسيط معتمد، ثم اختر صندوق مؤشرات يناسب أهدافك المالية ومستوى تحمل للمخاطر. الاستثمار المنتظم والمستمر هو مفتاح النجاح في بناء الثروة عبر هذه الصناديق.</p>",
+    "contentEn": "<h2 id='s1'>What are Index Funds?</h2><p>Index funds are investment vehicles that track a specific market index, allowing you to buy a diversified basket of companies all at once. These funds eliminate the need to pick individual stocks and provide instant diversification to protect your portfolio from sharp fluctuations.</p><h2 id='s2'>Why Are They the Simplest Choice for Investors?</h2><p>These funds are simple because they do not require constant stock market monitoring or complex company analysis. Once you invest your money, the fund manages the portfolio on your behalf based on the target index performance.</p><h2 id='s3'>Low Fees and Major Benefits</h2><p>Index funds feature very low management fees compared to actively managed funds, meaning you keep the vast majority of your profits. This cost-saving plays a pivotal role in maximizing your long-term returns.</p><h2 id='s4'>How to Start Investing in Them Today?</h2><p>To begin, open an account with a licensed broker, then choose an index fund that suits your financial goals and risk tolerance. Regular and consistent investing is the key to building wealth through these funds.</p>"
   }
 ];
 

@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-06
-// Total articles: 224
+// Last updated: 2026-12-07
+// Total articles: 225
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -16195,6 +16195,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>ما هي الأراضي البيضاء؟</h2><p>الأراضي البيضاء هي عقارات غير مسورة وغير مطورة داخل النطاق العمراني للمدن، وتعتبر من أقدم وأبرز قنوات الاستثمار العقاري.</p><h2 id='s2'>دراسة الموقع والمستقبل</h2><p>يعد اختيار الموقع الاستراتيجي القريب من الخدمات ومشاريع البنية التحتية العامل الأهم في نجاح ومضاعفة قيمة الأرض بمرور الوقت.</p><h2 id='s3'>الرسوم والأنظمة الحكومية</h2><p>يجب على المستثمر الإلمام التام بالرسوم المفروضة على الأراضي البيضاء واللوائح التنظيمية المحلية لتجنب أي تكاليف إضافية غير محسوبة.</p><h2 id='s4'>استراتيجيات الخروج والربح</h2><p>تتعدد طرق الاستفادة من هذه الأراضي إما بالاحتفاظ بها لحين ارتفاع قيمتها أو تطويرها، مما يتطلب رؤية استثمارية واضحة وطويلة الأجل.</p>",
     "contentEn": "<h2 id='s1'>What are White Lands?</h2><p>White lands are undeveloped and unfenced properties within the urban boundary of cities, considered one of the oldest and most prominent real estate investment channels.</p><h2 id='s2'>Location and Future Study</h2><p>Choosing a strategic location close to services and infrastructure projects is the most important factor in the success and multiplication of the land's value over time.</p><h2 id='s3'>Government Fees and Regulations</h2><p>Investors must be fully aware of the fees imposed on white lands and local regulatory bylaws to avoid any unexpected additional costs.</p><h2 id='s4'>Exit and Profit Strategies</h2><p>There are multiple ways to benefit from these lands, either by holding them until their value rises or by developing them, which requires a clear, long-term investment vision.</p>"
+  },
+  {
+    "id": 225,
+    "slug": "ethereum-more-than-just-a-cryptocurrency",
+    "title": "الإيثيريوم: أكثر من مجرد عملة رقمية",
+    "titleEn": "Ethereum: More Than Just a Cryptocurrency",
+    "summary": "تستكشف هذه المقالة كيف يتجاوز الإيثيريوم مفهوم العملة الرقمية ليصبح نظاماً بيئياً شاملاً للتطبيقات اللامركزية.",
+    "summaryEn": "This article explores how Ethereum goes beyond being a digital currency to become a comprehensive ecosystem for decentralized applications.",
+    "excerpt": "تعرف على الأسباب التي تجعل الإيثيريوم العمود الفقري لعالم التكنولوجيا المالية الحديثة والويب الثالث.",
+    "excerptEn": "Learn why Ethereum is the backbone of modern fintech and Web3 technology.",
+    "category": "العملات الرقمية",
+    "categoryEn": "Cryptocurrency",
+    "categoryIcon": "₿",
+    "author": "ليلى القحطاني",
+    "authorEn": "Layla Al-Qahtani",
+    "authorInitial": "L",
+    "date": "7 ديسمبر 2026",
+    "dateEn": "December 7, 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "10",
+    "views": "2093",
+    "emoji": "₿",
+    "gradient": "linear-gradient(135deg,#1A3A5C,#2A5A8C)",
+    "image": "images/article225.jpg",
+    "featured": false,
+    "breadcrumb": "العملات الرقمية",
+    "breadcrumbEn": "Cryptocurrency",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "ما هو الإيثيريوم؟"
+      },
+      {
+        "id": "s2",
+        "text": "العقود الذكية: الثورة الحقيقية"
+      },
+      {
+        "id": "s3",
+        "text": "التمويل اللامركزي (DeFi)"
+      },
+      {
+        "id": "s4",
+        "text": "المستقبل وآفاق النمو"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "What is Ethereum?"
+      },
+      {
+        "id": "s2",
+        "text": "Smart Contracts: The Real Revolution"
+      },
+      {
+        "id": "s3",
+        "text": "Decentralized Finance (DeFi)"
+      },
+      {
+        "id": "s4",
+        "text": "Future and Growth Prospects"
+      }
+    ],
+    "related": [
+      171
+    ],
+    "content": "<h2 id='s1'>ما هو الإيثيريوم؟</h2><p>الإيثيريوم ليس مجرد عملة رقمية تُستخدم للتداول مثل البيتكوين، بل هو منصة برمجية عالمية لامركزية تعتمد على تقنية سلسلة الحلقات (البلوكشين).</p><p>تتيح هذه المنصة للمطورين بناء ونشر تطبيقات ذكية تعمل بشكل مستقل تماماً ودون أي تدخل مركزي.</p><h2 id='s2'>العقود الذكية: الثورة الحقيقية</h2><p>تُعد العقود الذكية شفرات برمجية تُنفذ تلقائياً عند تحقق شروط محددة مسبقاً، مما يلغي الحاجة إلى الوسطاء التقلديين.</p><p>تساهم هذه العقود في تقليل التكاليف وزيادة مستويات الأمان والشفافية في مختلف المعاملات التجارية والمالية.</p><h2 id='s3'>التمويل اللامركزي (DeFi)</h2><p>يمثل التمويل اللامركزي أحد أهم استخدامات شبكة الإيثيريوم، حيث يوفر خدمات مالية مثل الإقراض والاقتراض دون الحاجة للبنوك.</p><p>يتيح هذا النظام لأي شخص لديه اتصال بالإنترنت الوصول إلى الخدمات المالية العالمية بكل سهولة ويسر.</p><h2 id='s4'>المستقبل وآفاق النمو</h2><p>مع الانتقال المستمر نحو تطوير الشبكة وتحسين كفاءتها، يواصل الإيثيريوم ترسيخ مكانته كعمود فقري للاقتصاد الرقمي القادم.</p><p>تعد الاستثمار في تكنولوجيا الإيثيريوم رهاناً على مستقبل التطبيقات اللامركزية والويب الثالث.</p>",
+    "contentEn": "<h2 id='s1'>What is Ethereum?</h2><p>Ethereum is not just a digital currency used for trading like Bitcoin, but a global decentralized software platform built on blockchain technology.</p><p>This platform enables developers to build and deploy smart applications that run entirely autonomously without any central intervention.</p><h2 id='s2'>Smart Contracts: The Real Revolution</h2><p>Smart contracts are computer codes that execute automatically when predefined conditions are met, eliminating the need for traditional intermediaries.</p><p>These contracts help reduce costs and increase security and transparency in various commercial and financial transactions.</p><h2 id='s3'>Decentralized Finance (DeFi)</h2><p>Decentralized finance represents one of the most important use cases of the Ethereum network, providing financial services like lending and borrowing without banks.</p><p>This system allows anyone with an internet connection to access global financial services with ease.</p><h2 id='s4'>Future and Growth Prospects</h2><p>With continuous upgrades to improve network efficiency, Ethereum continues to solidify its position as the backbone of the coming digital economy.</p><p>Investing in Ethereum technology is a bet on the future of decentralized applications and Web3.</p>"
   }
 ];
 

@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-07
-// Total articles: 225
+// Last updated: 2026-12-09
+// Total articles: 226
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -16264,6 +16264,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>ما هو الإيثيريوم؟</h2><p>الإيثيريوم ليس مجرد عملة رقمية تُستخدم للتداول مثل البيتكوين، بل هو منصة برمجية عالمية لامركزية تعتمد على تقنية سلسلة الحلقات (البلوكشين).</p><p>تتيح هذه المنصة للمطورين بناء ونشر تطبيقات ذكية تعمل بشكل مستقل تماماً ودون أي تدخل مركزي.</p><h2 id='s2'>العقود الذكية: الثورة الحقيقية</h2><p>تُعد العقود الذكية شفرات برمجية تُنفذ تلقائياً عند تحقق شروط محددة مسبقاً، مما يلغي الحاجة إلى الوسطاء التقلديين.</p><p>تساهم هذه العقود في تقليل التكاليف وزيادة مستويات الأمان والشفافية في مختلف المعاملات التجارية والمالية.</p><h2 id='s3'>التمويل اللامركزي (DeFi)</h2><p>يمثل التمويل اللامركزي أحد أهم استخدامات شبكة الإيثيريوم، حيث يوفر خدمات مالية مثل الإقراض والاقتراض دون الحاجة للبنوك.</p><p>يتيح هذا النظام لأي شخص لديه اتصال بالإنترنت الوصول إلى الخدمات المالية العالمية بكل سهولة ويسر.</p><h2 id='s4'>المستقبل وآفاق النمو</h2><p>مع الانتقال المستمر نحو تطوير الشبكة وتحسين كفاءتها، يواصل الإيثيريوم ترسيخ مكانته كعمود فقري للاقتصاد الرقمي القادم.</p><p>تعد الاستثمار في تكنولوجيا الإيثيريوم رهاناً على مستقبل التطبيقات اللامركزية والويب الثالث.</p>",
     "contentEn": "<h2 id='s1'>What is Ethereum?</h2><p>Ethereum is not just a digital currency used for trading like Bitcoin, but a global decentralized software platform built on blockchain technology.</p><p>This platform enables developers to build and deploy smart applications that run entirely autonomously without any central intervention.</p><h2 id='s2'>Smart Contracts: The Real Revolution</h2><p>Smart contracts are computer codes that execute automatically when predefined conditions are met, eliminating the need for traditional intermediaries.</p><p>These contracts help reduce costs and increase security and transparency in various commercial and financial transactions.</p><h2 id='s3'>Decentralized Finance (DeFi)</h2><p>Decentralized finance represents one of the most important use cases of the Ethereum network, providing financial services like lending and borrowing without banks.</p><p>This system allows anyone with an internet connection to access global financial services with ease.</p><h2 id='s4'>Future and Growth Prospects</h2><p>With continuous upgrades to improve network efficiency, Ethereum continues to solidify its position as the backbone of the coming digital economy.</p><p>Investing in Ethereum technology is a bet on the future of decentralized applications and Web3.</p>"
+  },
+  {
+    "id": 226,
+    "slug": "blockchain-the-technology-changing-the-world",
+    "title": "البلوكشين: التقنية التي تغير العالم",
+    "titleEn": "Blockchain: The Technology Changing the World",
+    "summary": "تستعرض المقالة كيف تقنية البلوكشين تُحدث ثورة في القطاع المالي والعالمي عبر اللامركزية والأمان.",
+    "summaryEn": "The article explores how blockchain technology is revolutionizing the financial world and beyond through decentralization and security.",
+    "excerpt": "اكتشف كيف تغير تقنية البلوكشين مستقبل الاستثمار والمعاملات المالية اليوم.",
+    "excerptEn": "Discover how blockchain technology is changing the future of investment and financial transactions today.",
+    "category": "تقنية وثروة",
+    "categoryEn": "Tech & Wealth",
+    "categoryIcon": "🤖",
+    "author": "خالد المحسن",
+    "authorEn": "Khalid Al-Muhsen",
+    "authorInitial": "K",
+    "date": "9 ديسمبر 2026",
+    "dateEn": "December 9, 2026",
+    "dateISO": "2026-12-09",
+    "readTime": "10",
+    "views": "5753",
+    "emoji": "🤖",
+    "gradient": "linear-gradient(135deg,#1a0a00,#4a2800)",
+    "image": "images/article226.jpg",
+    "featured": false,
+    "breadcrumb": "تقنية وثروة",
+    "breadcrumbEn": "Tech & Wealth",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "ما هو البلوكشين؟"
+      },
+      {
+        "id": "s2",
+        "text": "الثورة المالية والاستثمارية"
+      },
+      {
+        "id": "s3",
+        "text": "تطبيقات خارج القطاع المالي"
+      },
+      {
+        "id": "s4",
+        "text": "مستقبل التقنية"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "What is Blockchain?"
+      },
+      {
+        "id": "s2",
+        "text": "Financial and Investment Revolution"
+      },
+      {
+        "id": "s3",
+        "text": "Applications Beyond Finance"
+      },
+      {
+        "id": "s4",
+        "text": "The Future of Technology"
+      }
+    ],
+    "related": [
+      22
+    ],
+    "content": "<h2 id='s1'>ما هو البلوكشين؟</h2><p>البلوكشين هي تقنية لتسجيل البيانات والمعلومات بطريقة تشبه دفتر الأستاذ الموزع، وتتميز بأعلى مستويات الأمان والشفافية. تعتمد على ربط الكتل ببعضها عبر التشفير، مما يجعل تعديل البيانات المسترجعة شبه مستحيل.</p><h2 id='s2'>الثورة المالية والاستثمارية</h2><p>أحدثت تقنية البلوكشين ثورة حقيقية في عالم الاستثمار من خلال العملات الرقمية والتمويل اللامركزي (DeFi). تتيح هذه التقنية للمستثمرين إجراء المعاملات بسرعة فائقة ودون الحاجة لوسطاء تقلديين.</p><h2 id='s3'>تطبيقات خارج القطاع المالي</h2><p>لا تقتصر فوائد البلوكشين على المال فقط، بل تمتد لتشمل سلاسل الإمداد، وإدارة الهوية الرقمية، والعقود الذكية. تساهم هذه التطبيقات في تقليل التكاليف التشيغيلية وزيادة الثقة بين الأطراف المختلفة.</p><h2 id='s4'>مستقبل التقنية</h2><p>تتجه الأنظار نحو البلوكشين باعتبارها ركيزة أساسية للاقتصادات الرقمية المستقبلية والتطور التكنولوجي. على الرغم من بعض التحديات التنظيمية، إلا أن آفاق نموها تبقى واعدة للغاية.</p>",
+    "contentEn": "<h2 id='s1'>What is Blockchain?</h2><p>Blockchain is a technology for recording data and information in a manner similar to a distributed ledger, characterized by high levels of security and transparency. It relies on linking blocks together via cryptography, making data tampering nearly impossible.</p><h2 id='s2'>Financial and Investment Revolution</h2><p>Blockchain has brought a true revolution to the investment world through cryptocurrencies and decentralized finance (DeFi). This technology enables investors to execute transactions at high speeds without traditional intermediaries.</p><h2 id='s3'>Applications Beyond Finance</h2><p>The benefits of blockchain are not limited to money; they extend to supply chains, digital identity management, and smart contracts. These applications help reduce operational costs and increase trust between parties.</p><h2 id='s4'>The Future of Technology</h2><p>Blockchain is seen as a fundamental pillar for future digital economies and technological development. Despite some regulatory challenges, its growth prospects remain extremely promising.</p>"
   }
 ];
 

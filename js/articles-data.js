@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-14
-// Total articles: 231
+// Last updated: 2026-12-15
+// Total articles: 232
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -16678,6 +16678,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>أهمية التسعير الذكي</h2><p>يعد التسعير الذكي حجر الأساس لأي مشروع تجا��ي ناجح، فهو لا يقتصر على تغطية التكاليف فحسب، بل يعكس القيمة الحقيقية للمنتج في نظر العميل.</p><p>من خلال تحديد السعر المناسب، تستطيع جذب الشريحة المستهدفة وبناء ميزة تنافسية قوية تضمن لك الاستمرار في السوق.</p><h2 id='s2'>تكلفة الإنتاج وهامش الربح</h2><p>الخطوة الأولى في التسعير تبدأ بحساب التكاليف الثابتة والمتغيرة بدقة لضمان عدم التعرض لأي خسائر مالية.</p><p>بعد تحديد التكلفة الإجمالية، يجب إضافة هامش ربح مدروس يتناسب مع طبيعة السوق والقدرة الشرائية للعملاء.</p><h2 id='s3'>التسعير بناءً على القيمة</h2><p>يعتمد هذا الاسلوب على السعر الذي يدفعه العميل بناءً على القيمة الفعالة والملموسة التي يوفرها المنتج له.</p><p>عندما يشعر العميل بأن المنتج يحل مشكلة حقيقية، فإنه سيكون مستعداً لدفع سعر أعلى مقارنة بالمنتجات المنافسة.</p><h2 id='s4'>مراقبة المنافسين والسوق</h2><p>يجب دائماً مراقبة أسعار المنافسين في نفس القطاع لضمان بقاء منتجاتك جذابة وقابلة للمنافسة.</p><p>التكيف السريع مع تغيرات السوق ومرونة الأسعار يساعدانك على اقتناص الفرص وتعظيم حجم المبيعات.</p>",
     "contentEn": "<h2 id='s1'>The Importance of Smart Pricing</h2><p>Smart pricing is the cornerstone of any successful business, as it goes beyond covering costs to reflect the true value of the product.</p><p>By setting the right price, you can attract your target audience and build a strong competitive advantage.</p><h2 id='s2'>Production Cost and Profit Margin</h2><p>The first step in pricing begins with accurately calculating fixed and variable costs to avoid financial losses.</p><p>After determining the total cost, a well-thought-out profit margin must be added to suit the market and customer purchasing power.</p><h2 id='s3'>Value-Based Pricing</h2><p>This approach relies on the price a customer pays based on the tangible value the product provides them.</p><p>When customers feel a product solves a real problem, they are willing to pay a higher price compared to competitors.</p><h2 id='s4'>Monitoring Competitors and Market</h2><p>You must always monitor competitor prices in the same sector to ensure your products remain attractive and competitive.</p><p>Quick adaptation to market changes and price flexibility help you seize opportunities and maximize sales volume.</p>"
+  },
+  {
+    "id": 232,
+    "slug": "ethereum-more-than-just-a-cryptocurrency",
+    "title": "الإيثيريوم: أكثر من مجرد عملة رقمية",
+    "titleEn": "Ethereum: More Than Just a Cryptocurrency",
+    "summary": "تستكشف هذه المقالة كيف يتجاوز الإيثيريوم مفهوم العملة الرقمية ليصبح منصة عالمية للتطبيقات اللامركزية.",
+    "summaryEn": "This article explores how Ethereum goes beyond being a digital currency to become a global platform for decentralized applications.",
+    "excerpt": "اكتشف لماذا يُعد الإيثيريوم العمود الفقري لعالم التمويل اللامركزي وتقنية العقود الذكية.",
+    "excerptEn": "Discover why Ethereum is considered the backbone of the decentralized finance world and smart contract technology.",
+    "category": "العملات الرقمية",
+    "categoryEn": "Cryptocurrency",
+    "categoryIcon": "₿",
+    "author": "د. سامي القحطاني",
+    "authorEn": "Dr. Sami Al-Qahtani",
+    "authorInitial": "S",
+    "date": "15 ديسمبر 2026",
+    "dateEn": "December 15, 2026",
+    "dateISO": "2026-12-15",
+    "readTime": "10",
+    "views": "5328",
+    "emoji": "₿",
+    "gradient": "linear-gradient(135deg,#0A1628,#1A3A5C)",
+    "image": "images/article232.jpg",
+    "featured": false,
+    "breadcrumb": "العملات الرقمية",
+    "breadcrumbEn": "Cryptocurrency",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "مقدمة عن الإيثيريوم"
+      },
+      {
+        "id": "s2",
+        "text": "قوة العقود الذكية"
+      },
+      {
+        "id": "s3",
+        "text": "التمويل اللامركزي والتطبيقات"
+      },
+      {
+        "id": "s4",
+        "text": "المستقبل وآفاق الاستثمار"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "Introduction to Ethereum"
+      },
+      {
+        "id": "s2",
+        "text": "The Power of Smart Contracts"
+      },
+      {
+        "id": "s3",
+        "text": "Decentralized Finance and Apps"
+      },
+      {
+        "id": "s4",
+        "text": "Future and Investment Horizons"
+      }
+    ],
+    "related": [
+      77
+    ],
+    "content": "<h2 id='s1'>مقدمة عن الإيثيريوم</h2><p>لا يُعد الإيثيريوم مجرد عملة رقمية تُستخدم للتداول، بل هو نظام بيئي متكامل يعيد صياغة مفهوم الإنترنت والتقنية المالية. يتيح للمطورين بناء تطبيقات لامركزية تعمل دون وسيط.</p><h2 id='s2'>قوة العقود الذكية</h2><p>تعتمد شبكة الإيثيريوم بشكل أساسي على العقود الذكية، وهي برمجيات تنفذ نفسها تلقائياً عند تحقق شروط معينة. هذه التقنية ألغت الحاجة للوسطاء في المعاملات المعقدة وفرت أماناً عالياً.</p><h2 id='s3'>التمويل اللامركزي والتطبيقات</h2><p>بفضل الإيثيريوم، نشأت ثورة التمويل اللامركزي (DeFi) التي توفر خدمات الإقراض والاقتراض والتداول بشكل مباشر بين الأفراد. كما فتح الباب أمام الرموز غير القابلة للاستبدال (NFTs).</p><h2 id='s4'>المستقبل وآفاق الاستثمار</h2><p>يمثل الاستثمار في الإيثيريوم رهاناً على مستقبل تقنية البلوكشين وتطبيقات الويب الثالث (Web3). مع التحديثات المستمرة للشبكة نحو كفاءة أعلى، يظل الإيثيريوم ركيزة أساسية في محفظة أي مستثمر ذكي.</p>",
+    "contentEn": "<h2 id='s1'>Introduction to Ethereum</h2><p>Ethereum is not just a digital currency used for trading; it is an integrated ecosystem redefining the concept of the internet and financial technology. It enables developers to build decentralized applications running without intermediaries.</p><h2 id='s2'>The Power of Smart Contracts</h2><p>The Ethereum network relies primarily on smart contracts, which are software programs that execute automatically when specific conditions are met. This technology eliminates the need for intermediaries in complex transactions and provides high security.</p><h2 id='s3'>Decentralized Finance and Apps</h2><p>Thanks to Ethereum, the Decentralized Finance (DeFi) revolution emerged, providing lending, borrowing, and trading services directly between individuals. It also opened the door for Non-Fungible Tokens (NFTs).</p><h2 id='s4'>Future and Investment Horizons</h2><p>Investing in Ethereum represents a bet on the future of blockchain technology and Web3 applications. With continuous network upgrades toward higher efficiency, Ethereum remains a core pillar in any smart investor's portfolio.</p>"
   }
 ];
 

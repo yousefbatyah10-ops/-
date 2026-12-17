@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-15
-// Total articles: 232
+// Last updated: 2026-12-17
+// Total articles: 233
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -16747,6 +16747,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>مقدمة عن الإيثيريوم</h2><p>لا يُعد الإيثيريوم مجرد عملة رقمية تُستخدم للتداول، بل هو نظام بيئي متكامل يعيد صياغة مفهوم الإنترنت والتقنية المالية. يتيح للمطورين بناء تطبيقات لامركزية تعمل دون وسيط.</p><h2 id='s2'>قوة العقود الذكية</h2><p>تعتمد شبكة الإيثيريوم بشكل أساسي على العقود الذكية، وهي برمجيات تنفذ نفسها تلقائياً عند تحقق شروط معينة. هذه التقنية ألغت الحاجة للوسطاء في المعاملات المعقدة وفرت أماناً عالياً.</p><h2 id='s3'>التمويل اللامركزي والتطبيقات</h2><p>بفضل الإيثيريوم، نشأت ثورة التمويل اللامركزي (DeFi) التي توفر خدمات الإقراض والاقتراض والتداول بشكل مباشر بين الأفراد. كما فتح الباب أمام الرموز غير القابلة للاستبدال (NFTs).</p><h2 id='s4'>المستقبل وآفاق الاستثمار</h2><p>يمثل الاستثمار في الإيثيريوم رهاناً على مستقبل تقنية البلوكشين وتطبيقات الويب الثالث (Web3). مع التحديثات المستمرة للشبكة نحو كفاءة أعلى، يظل الإيثيريوم ركيزة أساسية في محفظة أي مستثمر ذكي.</p>",
     "contentEn": "<h2 id='s1'>Introduction to Ethereum</h2><p>Ethereum is not just a digital currency used for trading; it is an integrated ecosystem redefining the concept of the internet and financial technology. It enables developers to build decentralized applications running without intermediaries.</p><h2 id='s2'>The Power of Smart Contracts</h2><p>The Ethereum network relies primarily on smart contracts, which are software programs that execute automatically when specific conditions are met. This technology eliminates the need for intermediaries in complex transactions and provides high security.</p><h2 id='s3'>Decentralized Finance and Apps</h2><p>Thanks to Ethereum, the Decentralized Finance (DeFi) revolution emerged, providing lending, borrowing, and trading services directly between individuals. It also opened the door for Non-Fungible Tokens (NFTs).</p><h2 id='s4'>Future and Investment Horizons</h2><p>Investing in Ethereum represents a bet on the future of blockchain technology and Web3 applications. With continuous network upgrades toward higher efficiency, Ethereum remains a core pillar in any smart investor's portfolio.</p>"
+  },
+  {
+    "id": 233,
+    "slug": "how-to-buy-gold-bars-in-saudi-arabia",
+    "title": "كيف تشتري سبائك ذهب في السعودية",
+    "titleEn": "How to Buy Gold Bars in Saudi Arabia",
+    "summary": "دليلك الشامل لخطوات وشروط شراء سبائك الذهب بطريقة آمنة ومربحة في المملكة العربية السعودية.",
+    "summaryEn": "Your comprehensive guide to the steps and conditions for buying gold bullion safely and profitably in Saudi Arabia.",
+    "excerpt": "تعرف على أهم النصائح والأماكن الموثوقة لشراء سبائك الذهب في السوق السعودي بأفضل الأسعار.",
+    "excerptEn": "Learn about the most important tips and trusted places to buy gold bullion in the Saudi market at the best prices.",
+    "category": "الذهب والمعادن",
+    "categoryEn": "Gold & Metals",
+    "categoryIcon": "🧸",
+    "author": "فاطمة الشهري",
+    "authorEn": "Fatima Al-Shahri",
+    "authorInitial": "F",
+    "date": "17 ديسمبر 2026",
+    "dateEn": "December 17, 2026",
+    "dateISO": "2026-12-17",
+    "readTime": "9",
+    "views": "5484",
+    "emoji": "🧸",
+    "gradient": "linear-gradient(135deg,#201040,#402080)",
+    "image": "images/article233.jpg",
+    "featured": false,
+    "breadcrumb": "الذهب والمعادن",
+    "breadcrumbEn": "Gold & Metals",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "مقدمة عن الاستثمار في الذهب بالسعودية"
+      },
+      {
+        "id": "s2",
+        "text": "أفضل الأماكن لشراء سبائك الذهب"
+      },
+      {
+        "id": "s3",
+        "text": "نصائح هامة قبل اتمام عمل��ة الشراء"
+      },
+      {
+        "id": "s4",
+        "text": "طرق تخزين وحفظ الذهب بأمان"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "Introduction to Gold Investment in Saudi Arabia"
+      },
+      {
+        "id": "s2",
+        "text": "Best Places to Buy Gold Bullion"
+      },
+      {
+        "id": "s3",
+        "text": "Important Tips Before Purchasing"
+      },
+      {
+        "id": "s4",
+        "text": "How to Store and Keep Gold Safely"
+      }
+    ],
+    "related": [
+      157
+    ],
+    "content": "<h2 id='s1'>مقدمة عن الاستثمار في الذهب بالسعودية</h2><p>يُعد الذهب أحد أكثر الأصول أماناً واستقراراً في المملكة العربية السعودية، حيث يلجأ إليه الكثيرون لحماية ثرواتهم ضد تقلبات الأسواق المالية والتضخم.</p><h2 id='s2'>أفضل الأماكن لشراء سبائك الذهب</h2><p>يمكنك شراء السبائك عبر المحلات المعتمدة في أسواق الذهب المحلية مثل سوق الذهب بالرياض أو جدة، بالإضافة إلى المتاجر الإلكترونية الموثوقة والبنوك المرخصة.</p><h2 id='s3'>نصائح هامة قبل اتمام عملية الشراء</h2><p>احرص دائماً على التأكد من عيار السبيكة (غالباً 24 قيراط)، ووجود ختم سويسري أو سعودي معتمد، والحصول على فاتورة ضريبية رسمية تثبت الوزن والنقاء.</p><h2 id='s4'>طرق تخزين وحفظ الذهب بأمان</h2><p>بعد الشراء، من الضروري تخزين السبائك في مكان آمن مثل خزائن البنوك أو خزن منزلية محصنة لضمان حمايتها من السرقة أو التلف.</p>",
+    "contentEn": "<h2 id='s1'>Introduction to Gold Investment in Saudi Arabia</h2><p>Gold is considered one of the safest and most stable assets in the Kingdom of Saudi Arabia, with many turning to it to protect their wealth against financial market volatility and inflation.</p><h2 id='s2'>Best Places to Buy Gold Bullion</h2><p>You can buy bullion through certified stores in local gold markets such as the gold markets in Riyadh or Jeddah, in addition to trusted online stores and licensed banks.</p><h2 id='s3'>Important Tips Before Purchasing</h2><p>Always ensure the bullion's purity (usually 24k), the presence of a certified Swiss or Saudi hallmark, and obtain an official tax invoice proving the weight and purity.</p><h2 id='s4'>How to Store and Keep Gold Safely</h2><p>After purchase, it is essential to store the bullion in a secure place such as bank safe deposit boxes or fortified home safes to ensure protection against theft or damage.</p>"
   }
 ];
 

@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-17
-// Total articles: 233
+// Last updated: 2026-12-18
+// Total articles: 234
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -16816,6 +16816,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>مقدمة عن الاستثمار في الذهب بالسعودية</h2><p>يُعد الذهب أحد أكثر الأصول أماناً واستقراراً في المملكة العربية السعودية، حيث يلجأ إليه الكثيرون لحماية ثرواتهم ضد تقلبات الأسواق المالية والتضخم.</p><h2 id='s2'>أفضل الأماكن لشراء سبائك الذهب</h2><p>يمكنك شراء السبائك عبر المحلات المعتمدة في أسواق الذهب المحلية مثل سوق الذهب بالرياض أو جدة، بالإضافة إلى المتاجر الإلكترونية الموثوقة والبنوك المرخصة.</p><h2 id='s3'>نصائح هامة قبل اتمام عملية الشراء</h2><p>احرص دائماً على التأكد من عيار السبيكة (غالباً 24 قيراط)، ووجود ختم سويسري أو سعودي معتمد، والحصول على فاتورة ضريبية رسمية تثبت الوزن والنقاء.</p><h2 id='s4'>طرق تخزين وحفظ الذهب بأمان</h2><p>بعد الشراء، من الضروري تخزين السبائك في مكان آمن مثل خزائن البنوك أو خزن منزلية محصنة لضمان حمايتها من السرقة أو التلف.</p>",
     "contentEn": "<h2 id='s1'>Introduction to Gold Investment in Saudi Arabia</h2><p>Gold is considered one of the safest and most stable assets in the Kingdom of Saudi Arabia, with many turning to it to protect their wealth against financial market volatility and inflation.</p><h2 id='s2'>Best Places to Buy Gold Bullion</h2><p>You can buy bullion through certified stores in local gold markets such as the gold markets in Riyadh or Jeddah, in addition to trusted online stores and licensed banks.</p><h2 id='s3'>Important Tips Before Purchasing</h2><p>Always ensure the bullion's purity (usually 24k), the presence of a certified Swiss or Saudi hallmark, and obtain an official tax invoice proving the weight and purity.</p><h2 id='s4'>How to Store and Keep Gold Safely</h2><p>After purchase, it is essential to store the bullion in a secure place such as bank safe deposit boxes or fortified home safes to ensure protection against theft or damage.</p>"
+  },
+  {
+    "id": 234,
+    "slug": "platinum-the-forgotten-investment-metal",
+    "title": "البلاتينيوم: المعدن المنسي في عالم الاستثمار",
+    "titleEn": "Platinum: The Forgotten Investment Metal",
+    "summary": "استكشف معنا لماذا يُعد البلاتينيوم فرصة استثمارية واعدة وغالباً ما يتم تجاهله مقارنة بالذهب والفضة.",
+    "summaryEn": "Explore why platinum is a promising yet frequently overlooked investment opportunity compared to gold and silver.",
+    "excerpt": "تعرف على البلاتينيوم، المعدن الثمين الذي يقدم للمستثمرين قيمة فرصة نادرة بعيداً عن أضواء الذهب.",
+    "excerptEn": "Discover platinum, the precious metal offering investors rare value away from the spotlight of gold.",
+    "category": "الذهب والمعادن",
+    "categoryEn": "Gold & Metals",
+    "categoryIcon": "🧸",
+    "author": "محمد العمري",
+    "authorEn": "Mohammed Al-Omari",
+    "authorInitial": "M",
+    "date": "18 ديسمبر 2026",
+    "dateEn": "December 18, 2026",
+    "dateISO": "2026-12-18",
+    "readTime": "9",
+    "views": "2783",
+    "emoji": "🧸",
+    "gradient": "linear-gradient(135deg,#112244,#1a3a5c)",
+    "image": "images/article234.jpg",
+    "featured": false,
+    "breadcrumb": "الذهب والمعادن",
+    "breadcrumbEn": "Gold & Metals",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "مقدمة عن البلاتينيوم"
+      },
+      {
+        "id": "s2",
+        "text": "لماذا يُنسى البلاتينيوم؟"
+      },
+      {
+        "id": "s3",
+        "text": "الاستخدامات الصناعية والطلب"
+      },
+      {
+        "id": "s4",
+        "text": "كيف تبدأ الاستثمار فيه؟"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "Introduction to Platinum"
+      },
+      {
+        "id": "s2",
+        "text": "Why is Platinum Forgotten?"
+      },
+      {
+        "id": "s3",
+        "text": "Industrial Uses and Demand"
+      },
+      {
+        "id": "s4",
+        "text": "How to Start Investing?"
+      }
+    ],
+    "related": [
+      169
+    ],
+    "content": "<h2 id='s1'>مقدمة عن البلاتينيوم</h2><p>يُعتبر البلاتينيوم واحداً من أندر المعادن الثمينة في العالم، وغالباً ما يظل في ظل الذهب والفضة رغم أهميته الصناعية والاقتصادية الكبيرة.</p><h2 id='s2'>لماذا يُنسى البلاتينيوم؟</h2><p>يركز معظم المستثمرين على الذهب كملاذ آمن، مما يتيح فرصة فريدة لاقتناء البلاتينيوم بأسعار قد تكون أقل بكثير من قيمته الجوهرية الحقيقية.</p><h2 id='s3'>الاستخدامات الصناعية والطلب</h2><p>يتميز البلاتينيوم بدخوله الأساسي في صناعات تقليل الانبعاثات وصناعة الهيدروجين، مما يمنحه دعماً قوياً للطلب المستقبلي على المدى الطويل.</p><h2 id='s4'>كيف تبدأ الاستثمار فيه؟</h2><p>يمكنك الاستثمار في البلاتينيوم عبر شراء السبائك والعملات المعدنية، أو من خلال صناديق الاستثمار المتداولة لتنويع محفظتك الاستثمارية بذكاء.</p>",
+    "contentEn": "<h2 id='s1'>Introduction to Platinum</h2><p>Platinum is considered one of the rarest precious metals in the world, often remaining in the shadow of gold and silver despite its significant industrial and economic importance.</p><h2 id='s2'>Why is Platinum Forgotten?</h2><p>Most investors focus on gold as a safe haven, creating a unique opportunity to acquire platinum at prices that may be well below its true intrinsic value.</p><h2 id='s3'>Industrial Uses and Demand</h2><p>Platinum stands out for its essential role in emission reduction and hydrogen technologies, providing strong long-term support for future demand.</p><h2 id='s4'>How to Start Investing?</h2><p>You can invest in platinum by purchasing physical bars and coins, or through exchange-traded funds (ETFs) to smartly diversify your investment portfolio.</p>"
   }
 ];
 

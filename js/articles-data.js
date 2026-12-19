@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-18
-// Total articles: 234
+// Last updated: 2026-12-19
+// Total articles: 235
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -16885,6 +16885,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>مقدمة عن البلاتينيوم</h2><p>يُعتبر البلاتينيوم واحداً من أندر المعادن الثمينة في العالم، وغالباً ما يظل في ظل الذهب والفضة رغم أهميته الصناعية والاقتصادية الكبيرة.</p><h2 id='s2'>لماذا يُنسى البلاتينيوم؟</h2><p>يركز معظم المستثمرين على الذهب كملاذ آمن، مما يتيح فرصة فريدة لاقتناء البلاتينيوم بأسعار قد تكون أقل بكثير من قيمته الجوهرية الحقيقية.</p><h2 id='s3'>الاستخدامات الصناعية والطلب</h2><p>يتميز البلاتينيوم بدخوله الأساسي في صناعات تقليل الانبعاثات وصناعة الهيدروجين، مما يمنحه دعماً قوياً للطلب المستقبلي على المدى الطويل.</p><h2 id='s4'>كيف تبدأ الاستثمار فيه؟</h2><p>يمكنك الاستثمار في البلاتينيوم عبر شراء السبائك والعملات المعدنية، أو من خلال صناديق الاستثمار المتداولة لتنويع محفظتك الاستثمارية بذكاء.</p>",
     "contentEn": "<h2 id='s1'>Introduction to Platinum</h2><p>Platinum is considered one of the rarest precious metals in the world, often remaining in the shadow of gold and silver despite its significant industrial and economic importance.</p><h2 id='s2'>Why is Platinum Forgotten?</h2><p>Most investors focus on gold as a safe haven, creating a unique opportunity to acquire platinum at prices that may be well below its true intrinsic value.</p><h2 id='s3'>Industrial Uses and Demand</h2><p>Platinum stands out for its essential role in emission reduction and hydrogen technologies, providing strong long-term support for future demand.</p><h2 id='s4'>How to Start Investing?</h2><p>You can invest in platinum by purchasing physical bars and coins, or through exchange-traded funds (ETFs) to smartly diversify your investment portfolio.</p>"
+  },
+  {
+    "id": 235,
+    "slug": "how-to-analyze-earnings-reports",
+    "title": "كيف تحلل تقارير أرباح الشركات",
+    "titleEn": "How to Analyze Earnings Reports",
+    "summary": "دليلك الشامل لفهم وتحليل تقارير أرباح الشركات واتخاذ قرارات استثمارية مدروسة.",
+    "summaryEn": "Your comprehensive guide to understanding and analyzing corporate earnings reports for informed investment decisions.",
+    "excerpt": "تعلم كيفية قراءة تقارير الأرباح المالية وكشف الفرص الاستثمارية الحقيقية في الأسواق.",
+    "excerptEn": "Learn how to read financial earnings reports and uncover true investment opportunities in the markets.",
+    "category": "الأسهم",
+    "categoryEn": "Stocks",
+    "categoryIcon": "📈",
+    "author": "عمر الخالدي",
+    "authorEn": "Omar Al-Khalidi",
+    "authorInitial": "O",
+    "date": "19 ديسمبر 2026",
+    "dateEn": "December 19, 2026",
+    "dateISO": "2026-12-19",
+    "readTime": "11",
+    "views": "4197",
+    "emoji": "📈",
+    "gradient": "linear-gradient(135deg,#0A1628,#112244)",
+    "image": "images/article235.jpg",
+    "featured": false,
+    "breadcrumb": "الأسهم",
+    "breadcrumbEn": "Stocks",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "ما هو تقارير الأرباح؟"
+      },
+      {
+        "id": "s2",
+        "text": "قراءة قائمة الدخل"
+      },
+      {
+        "id": "s3",
+        "text": "فحص الميزانية العمومية"
+      },
+      {
+        "id": "s4",
+        "text": "مؤشرات الربحية والتقييم"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "What are Earnings Reports?"
+      },
+      {
+        "id": "s2",
+        "text": "Reading the Income Statement"
+      },
+      {
+        "id": "s3",
+        "text": "Examining the Balance Sheet"
+      },
+      {
+        "id": "s4",
+        "text": "Profitability and Valuation Ratios"
+      }
+    ],
+    "related": [
+      50
+    ],
+    "content": "<h2 id='s1'>ما هو تقارير الأرباح؟</h2><p>تقارير الأرباح هي إقرارات مالية تصدرها الشركات العامة كل ربع سنة لتوضيح أدائها المالي وربحيتها للمستثمرين والجمهور.</p><p>تعتبر هذه التقارير بمثابة النافذة التي يطل من خلالها المستثمر على صحة الشركة وقدرتها على النمو المستقبلي.</p><h2 id='s2'>قراءة قائمة الدخل</h2><p>تُظهر قائمة الدخل إيرادات الشركة وتكاليفها وصافي أرباحها خلال فترة زمنية محددة. التركيز على نمو الإيرادات يوضح قوة الطلب على منتجات الشركة.</p><p>مقارنة صافي الدخل بالفترات السابقة يساعد في تقييم كفاءة الإدارة في ضبط المصروفات وتعظيم الأرباح.</p><h2 id='s3'>فحص الميزانية العمومية</h2><p>تعرض الميزانية العمومية أصول الشركة وخصومها وحقوق الملكية في نقطة زمنية معينة. حجم الديون والسيولة النقدية هما مفتاحان أساسيان لتحديد الاستقرار المالي.</p><p>الشركات ذات الميزانيات القوية تكون أكثر قدرة على مواجهة الأزمات الاقتصادية واقتناص فرص التوسع.</p><h2 id='s4'>مؤشرات الربحية والتقييم</h2><p>يساعد ربح السهم ومعدل العائد على حقوق الملكية في قياس مدى جاذبية الاستثمار مقارنة بالشركات المنافسة في نفس القطاع.</p><p>ربط هذه المؤشرات بالسعر الحالي للسهم يمنحك نظرة أشمل عما إذا كان السهم مقوماً بأقل من قيمته الحقيقية أم لا.</p>",
+    "contentEn": "<h2 id='s1'>What are Earnings Reports?</h2><p>Earnings reports are financial statements issued by public companies every quarter to clarify their financial performance and profitability to investors and the public.</p><p>These reports serve as a window through which investors can view the company's health and its potential for future growth.</p><h2 id='s2'>Reading the Income Statement</h2><p>The income statement shows a company's revenue, costs, and net income over a specific period. Focusing on revenue growth demonstrates the strength of demand for the company's products.</p><p>Comparing net income to previous periods helps assess management's efficiency in controlling expenses and maximizing profits.</p><h2 id='s3'>Examining the Balance Sheet</h2><p>The balance sheet displays a company's assets, liabilities, and shareholders' equity at a specific point in time. Debt levels and cash flow are key factors in determining financial stability.</p><p>Companies with strong balance sheets are better equipped to withstand economic crises and seize expansion opportunities.</p><h2 id='s4'>Profitability and Valuation Ratios</h2><p>Earnings per share and return on equity help measure investment attractiveness compared to competitors in the same sector.</p><p>Linking these indicators to the current stock price gives a comprehensive view of whether the stock is undervalued or overvalued.</p>"
   }
 ];
 

@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-19
-// Total articles: 235
+// Last updated: 2026-12-20
+// Total articles: 236
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -16954,6 +16954,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>ما هو تقارير الأرباح؟</h2><p>تقارير الأرباح هي إقرارات مالية تصدرها الشركات العامة كل ربع سنة لتوضيح أدائها المالي وربحيتها للمستثمرين والجمهور.</p><p>تعتبر هذه التقارير بمثابة النافذة التي يطل من خلالها المستثمر على صحة الشركة وقدرتها على النمو المستقبلي.</p><h2 id='s2'>قراءة قائمة الدخل</h2><p>تُظهر قائمة الدخل إيرادات الشركة وتكاليفها وصافي أرباحها خلال فترة زمنية محددة. التركيز على نمو الإيرادات يوضح قوة الطلب على منتجات الشركة.</p><p>مقارنة صافي الدخل بالفترات السابقة يساعد في تقييم كفاءة الإدارة في ضبط المصروفات وتعظيم الأرباح.</p><h2 id='s3'>فحص الميزانية العمومية</h2><p>تعرض الميزانية العمومية أصول الشركة وخصومها وحقوق الملكية في نقطة زمنية معينة. حجم الديون والسيولة النقدية هما مفتاحان أساسيان لتحديد الاستقرار المالي.</p><p>الشركات ذات الميزانيات القوية تكون أكثر قدرة على مواجهة الأزمات الاقتصادية واقتناص فرص التوسع.</p><h2 id='s4'>مؤشرات الربحية والتقييم</h2><p>يساعد ربح السهم ومعدل العائد على حقوق الملكية في قياس مدى جاذبية الاستثمار مقارنة بالشركات المنافسة في نفس القطاع.</p><p>ربط هذه المؤشرات بالسعر الحالي للسهم يمنحك نظرة أشمل عما إذا كان السهم مقوماً بأقل من قيمته الحقيقية أم لا.</p>",
     "contentEn": "<h2 id='s1'>What are Earnings Reports?</h2><p>Earnings reports are financial statements issued by public companies every quarter to clarify their financial performance and profitability to investors and the public.</p><p>These reports serve as a window through which investors can view the company's health and its potential for future growth.</p><h2 id='s2'>Reading the Income Statement</h2><p>The income statement shows a company's revenue, costs, and net income over a specific period. Focusing on revenue growth demonstrates the strength of demand for the company's products.</p><p>Comparing net income to previous periods helps assess management's efficiency in controlling expenses and maximizing profits.</p><h2 id='s3'>Examining the Balance Sheet</h2><p>The balance sheet displays a company's assets, liabilities, and shareholders' equity at a specific point in time. Debt levels and cash flow are key factors in determining financial stability.</p><p>Companies with strong balance sheets are better equipped to withstand economic crises and seize expansion opportunities.</p><h2 id='s4'>Profitability and Valuation Ratios</h2><p>Earnings per share and return on equity help measure investment attractiveness compared to competitors in the same sector.</p><p>Linking these indicators to the current stock price gives a comprehensive view of whether the stock is undervalued or overvalued.</p>"
+  },
+  {
+    "id": 236,
+    "slug": "how-to-eliminate-debt-permanently",
+    "title": "كيف تتخلص من الديون نهائياً",
+    "titleEn": "How to Eliminate Debt Permanently",
+    "summary": "دليلك الشامل للتخلص من الديون نهائياً وتحقيق الاستقرار المالي.",
+    "summaryEn": "Your comprehensive guide to getting out of debt permanently and achieving financial stability.",
+    "excerpt": "تعرف على خطوات عملية وفعالة للخروج من دائرة الديون وبناء مستقبل مالي آمن.",
+    "excerptEn": "Learn practical and effective steps to get out of the debt cycle and build a secure financial future.",
+    "category": "المالية الشخصية",
+    "categoryEn": "Personal Finance",
+    "categoryIcon": "🎯",
+    "author": "محمد العمري",
+    "authorEn": "Mohammed Al-Omari",
+    "authorInitial": "M",
+    "date": "20 ديسمبر 2026",
+    "dateEn": "December 20, 2026",
+    "dateISO": "2026-12-20",
+    "readTime": "9",
+    "views": "2525",
+    "emoji": "🎯",
+    "gradient": "linear-gradient(135deg,#1a0a00,#4a2800)",
+    "image": "images/article236.jpg",
+    "featured": false,
+    "breadcrumb": "المالية الشخصية",
+    "breadcrumbEn": "Personal Finance",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "تقييم الوضع المالي"
+      },
+      {
+        "id": "s2",
+        "text": "وضع ميزانية صارمة"
+      },
+      {
+        "id": "s3",
+        "text": "استراتيجية سداد الديون"
+      },
+      {
+        "id": "s4",
+        "text": "تجنب الديون المستقبلية"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "Assess Your Financial Situation"
+      },
+      {
+        "id": "s2",
+        "text": "Create a Strict Budget"
+      },
+      {
+        "id": "s3",
+        "text": "Debt Repayment Strategies"
+      },
+      {
+        "id": "s4",
+        "text": "Avoid Future Debt"
+      }
+    ],
+    "related": [
+      14
+    ],
+    "content": "<h2 id='s1'>تقييم الوضع المالي</h2><p>الخطوة الأولى للتخلص من الديون هي مواجهة الواقع وحصر كافة الالتزامات المالية بدقة. قم بتسجيل جميع ��يونك، بما في ذلك المبالغ الأصلية، أسعار الفائدة، والحد الأدنى للمدفوعات الشهرية لتتمكن من وضع خطة عمل واضحة.</p><h2 id='s2'>وضع ميزانية صارمة</h2><p>تساعدك الميزانية المحددة على التحكم في نفقاتك وتوجيه الأموال الزائدة لسداد الديون. قم بت reducing المصاريف غير الضرورية والتركيز على الأساسيات حتى تكمل رحلة التخلص من الديون.</p><h2 id='s3'>استراتيجية سداد الديون</h2><p>اختر إما طريقة \"كرة雪ة الثلج\" التي تبدأ بسداد أصغر الديون أولاً، أو طريقة \"انهيار الثلج\" التي تستهدف الديون ذات الفائدة الأعلى. كلتا الطريقتين فعالتان لتسريع وتيرة السداد واستعادة السيطرة.</p><h2 id='s4'>تجنب الديون المستقبلية</h2><p>بعد التخلص من ديونك، من الضروري بناء صندوق طوارئ لتجنب الوقوع في فخ الاقتراض مجددًا. التزم بالعيش ضمن إمكانياتك المالية وادخر بانتظام لتحقيق أهدافك.</p>",
+    "contentEn": "<h2 id='s1'>Assess Your Financial Situation</h2><p>The first step to getting rid of debt is facing reality and accurately listing all financial obligations. Record all your debts, including principal amounts, interest rates, and minimum monthly payments to create a clear action plan.</p><h2 id='s2'>Create a Strict Budget</h2><p>A defined budget helps you control expenses and direct extra money toward debt repayment. Cut unnecessary expenses and focus on the basics until your debt-free journey is complete.</p><h2 id='s3'>Debt Repayment Strategies</h2><p>Choose either the \"snowball\" method starting with the smallest debts first, or the \"avalanche\" method targeting highest interest debts. Both are effective for accelerating repayment and regaining control.</p><h2 id='s4'>Avoid Future Debt</h2><p>After clearing your debts, building an emergency fund is essential to avoid falling back into borrowing. Commit to living within your means and save regularly to achieve your goals.</p>"
   }
 ];
 

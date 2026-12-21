@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-20
-// Total articles: 236
+// Last updated: 2026-12-21
+// Total articles: 237
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -17023,6 +17023,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>تقييم الوضع المالي</h2><p>الخطوة الأولى للتخلص من الديون هي مواجهة الواقع وحصر كافة الالتزامات المالية بدقة. قم بتسجيل جميع ��يونك، بما في ذلك المبالغ الأصلية، أسعار الفائدة، والحد الأدنى للمدفوعات الشهرية لتتمكن من وضع خطة عمل واضحة.</p><h2 id='s2'>وضع ميزانية صارمة</h2><p>تساعدك الميزانية المحددة على التحكم في نفقاتك وتوجيه الأموال الزائدة لسداد الديون. قم بت reducing المصاريف غير الضرورية والتركيز على الأساسيات حتى تكمل رحلة التخلص من الديون.</p><h2 id='s3'>استراتيجية سداد الديون</h2><p>اختر إما طريقة \"كرة雪ة الثلج\" التي تبدأ بسداد أصغر الديون أولاً، أو طريقة \"انهيار الثلج\" التي تستهدف الديون ذات الفائدة الأعلى. كلتا الطريقتين فعالتان لتسريع وتيرة السداد واستعادة السيطرة.</p><h2 id='s4'>تجنب الديون المستقبلية</h2><p>بعد التخلص من ديونك، من الضروري بناء صندوق طوارئ لتجنب الوقوع في فخ الاقتراض مجددًا. التزم بالعيش ضمن إمكانياتك المالية وادخر بانتظام لتحقيق أهدافك.</p>",
     "contentEn": "<h2 id='s1'>Assess Your Financial Situation</h2><p>The first step to getting rid of debt is facing reality and accurately listing all financial obligations. Record all your debts, including principal amounts, interest rates, and minimum monthly payments to create a clear action plan.</p><h2 id='s2'>Create a Strict Budget</h2><p>A defined budget helps you control expenses and direct extra money toward debt repayment. Cut unnecessary expenses and focus on the basics until your debt-free journey is complete.</p><h2 id='s3'>Debt Repayment Strategies</h2><p>Choose either the \"snowball\" method starting with the smallest debts first, or the \"avalanche\" method targeting highest interest debts. Both are effective for accelerating repayment and regaining control.</p><h2 id='s4'>Avoid Future Debt</h2><p>After clearing your debts, building an emergency fund is essential to avoid falling back into borrowing. Commit to living within your means and save regularly to achieve your goals.</p>"
+  },
+  {
+    "id": 237,
+    "slug": "how-to-analyze-earnings-reports",
+    "title": "كيف تحلل تقارير أرباح الشركات",
+    "titleEn": "How to Analyze Earnings Reports",
+    "summary": "دليلك الشامل لفهم وتحليل تقارير أرباح الشركات لاتخاذ قرارات استثمارية مدروسة وذكية.",
+    "summaryEn": "Your comprehensive guide to understanding and analyzing corporate earnings reports for smart investment decisions.",
+    "excerpt": "تعرف على كيفية قراءة قوائم الدخل والميزانية العمومية لاكتشاف الفرص الحقيقية في الأسواق المالية.",
+    "excerptEn": "Learn how to read income statements and balance sheets to discover real opportunities in financial markets.",
+    "category": "الأسهم",
+    "categoryEn": "Stocks",
+    "categoryIcon": "📈",
+    "author": "مروان العمودي",
+    "authorEn": "Marwan Al-Amoudi",
+    "authorInitial": "M",
+    "date": "21 ديسمبر 2026",
+    "dateEn": "December 21, 2026",
+    "dateISO": "2026-12-21",
+    "readTime": "8",
+    "views": "4719",
+    "emoji": "📈",
+    "gradient": "linear-gradient(135deg,#1A3A5C,#2A5A8C)",
+    "image": "images/article237.jpg",
+    "featured": false,
+    "breadcrumb": "الأسهم",
+    "breadcrumbEn": "Stocks",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "أهمية تقارير الأرباح"
+      },
+      {
+        "id": "s2",
+        "text": "قائمة الدخل والإيرادات"
+      },
+      {
+        "id": "s3",
+        "text": "الميزانية العمومية والتدفقات النقدية"
+      },
+      {
+        "id": "s4",
+        "text": "مقارنة التوقعات بالنتائج"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "The Importance of Earnings Reports"
+      },
+      {
+        "id": "s2",
+        "text": "Income Statement and Revenue"
+      },
+      {
+        "id": "s3",
+        "text": "Balance Sheet and Cash Flows"
+      },
+      {
+        "id": "s4",
+        "text": "Comparing Expectations to Results"
+      }
+    ],
+    "related": [
+      187
+    ],
+    "content": "<h2 id='s1'>أهمية تقارير الأرباح</h2><p>تعتبر تقارير الأرباح النافذة التي يط�� من خلالها المستثمر على الأداء المالي الحقيقي للشركة. من خلال هذه التقارير، يمكنك تقييم مدى نجاح الإدارة في تحقيق أهدافها وتوليد عوائد مستدامة.</p><h2 id='s2'>قائمة الدخل والإيرادات</h2><p>تبدأ رحلة التحليل بقائمة الدخل للتعرف على حجم الإيرادات ونموها مقارنة بالفترات السابقة. التركيز يجب ألا ينصب فقط على صافي الربح، بل على جودة الأيرادات وكيفية نموها بمرور الوقت.</p><h2 id='s3'>الميزانية العمومية والتدفقات النقدية</h2><p>توضح الميزانية العمومية قوة المركز المالي للشركة من خلال مقارنة الأصول بالالتزامات والديون. أما قائمة التدفقات النقدية فتكشف عن النقد الفعلي الداخل والخارج، وهو المعيار الأهم لاستمرار أي نشاط تجاري.</p><h2 id='s4'>مقارنة التوقعات بالنتائج</h2><p>غالباً ما يتحرك سعر السهم بناءً على مدى مطابقة النتائج لتوقعات المحللين وليس فقط الأرقام المطلقة. دراسة توجيهات الإدارة للمستقبل تساعدك على استشراف الاتجاه القادم للسهم في السوق.</p>",
+    "contentEn": "<h2 id='s1'>The Importance of Earnings Reports</h2><p>Earnings reports are the window through which investors view a company's true financial performance. Through these reports, you can evaluate management's success in achieving goals and generating sustainable returns.</p><h2 id='s2'>Income Statement and Revenue</h2><p>The analysis journey begins with the income statement to examine revenue size and growth compared to previous periods. Focus should not only be on net profit, but on revenue quality and how it grows over time.</p><h2 id='s3'>Balance Sheet and Cash Flows</h2><p>The balance sheet illustrates the company's financial strength by comparing assets to liabilities and debt. Meanwhile, the cash flow statement reveals actual cash inflows and outflows, which is the most crucial metric for business continuity.</p><h2 id='s4'>Comparing Expectations to Results</h2><p>Stock prices often move based on how closely results match analyst expectations rather than just absolute numbers. Studying management's future guidance helps you anticipate the stock's upcoming market direction.</p>"
   }
 ];
 

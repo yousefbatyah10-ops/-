@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-21
-// Total articles: 237
+// Last updated: 2026-12-22
+// Total articles: 238
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -17092,6 +17092,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>أهمية تقارير الأرباح</h2><p>تعتبر تقارير الأرباح النافذة التي يط�� من خلالها المستثمر على الأداء المالي الحقيقي للشركة. من خلال هذه التقارير، يمكنك تقييم مدى نجاح الإدارة في تحقيق أهدافها وتوليد عوائد مستدامة.</p><h2 id='s2'>قائمة الدخل والإيرادات</h2><p>تبدأ رحلة التحليل بقائمة الدخل للتعرف على حجم الإيرادات ونموها مقارنة بالفترات السابقة. التركيز يجب ألا ينصب فقط على صافي الربح، بل على جودة الأيرادات وكيفية نموها بمرور الوقت.</p><h2 id='s3'>الميزانية العمومية والتدفقات النقدية</h2><p>توضح الميزانية العمومية قوة المركز المالي للشركة من خلال مقارنة الأصول بالالتزامات والديون. أما قائمة التدفقات النقدية فتكشف عن النقد الفعلي الداخل والخارج، وهو المعيار الأهم لاستمرار أي نشاط تجاري.</p><h2 id='s4'>مقارنة التوقعات بالنتائج</h2><p>غالباً ما يتحرك سعر السهم بناءً على مدى مطابقة النتائج لتوقعات المحللين وليس فقط الأرقام المطلقة. دراسة توجيهات الإدارة للمستقبل تساعدك على استشراف الاتجاه القادم للسهم في السوق.</p>",
     "contentEn": "<h2 id='s1'>The Importance of Earnings Reports</h2><p>Earnings reports are the window through which investors view a company's true financial performance. Through these reports, you can evaluate management's success in achieving goals and generating sustainable returns.</p><h2 id='s2'>Income Statement and Revenue</h2><p>The analysis journey begins with the income statement to examine revenue size and growth compared to previous periods. Focus should not only be on net profit, but on revenue quality and how it grows over time.</p><h2 id='s3'>Balance Sheet and Cash Flows</h2><p>The balance sheet illustrates the company's financial strength by comparing assets to liabilities and debt. Meanwhile, the cash flow statement reveals actual cash inflows and outflows, which is the most crucial metric for business continuity.</p><h2 id='s4'>Comparing Expectations to Results</h2><p>Stock prices often move based on how closely results match analyst expectations rather than just absolute numbers. Studying management's future guidance helps you anticipate the stock's upcoming market direction.</p>"
+  },
+  {
+    "id": 238,
+    "slug": "affiliate-marketing-beginners-guide",
+    "title": "التسويق بالعمولة: دليل المبتدئين",
+    "titleEn": "Affiliate Marketing: Beginner's Guide",
+    "summary": "دليل شامل للمبتدئين حول كيفية البدء في مجال التسويق بالعمولة وتحقيق دخل مالي عبر الإنترنت.",
+    "summaryEn": "A comprehensive beginner's guide on how to start affiliate marketing and generate income online.",
+    "excerpt": "تعرف على أساسيات التسويق بالعمولة وكيف تبدأ رحلتك لتحقيق الأرباح من الترويج للمنتجات الرقمية.",
+    "excerptEn": "Learn the basics of affiliate marketing and how to start your journey to profit from promoting digital products.",
+    "category": "الدخل السلبي",
+    "categoryEn": "Passive Income",
+    "categoryIcon": "💰",
+    "author": "مروان العمودي",
+    "authorEn": "Marwan Al-Amoudi",
+    "authorInitial": "M",
+    "date": "22 ديسمبر 2026",
+    "dateEn": "December 22, 2026",
+    "dateISO": "2026-12-22",
+    "readTime": "8",
+    "views": "2485",
+    "emoji": "💰",
+    "gradient": "linear-gradient(135deg,#1A3A5C,#2A5A8C)",
+    "image": "images/article238.jpg",
+    "featured": false,
+    "breadcrumb": "الدخل السلبي",
+    "breadcrumbEn": "Passive Income",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "ما هو التسويق بالعمولة؟"
+      },
+      {
+        "id": "s2",
+        "text": "كيف تبدأ كمرشح مبتدئ؟"
+      },
+      {
+        "id": "s3",
+        "text": "أفضل طرق الترويج"
+      },
+      {
+        "id": "s4",
+        "text": "نصائح للنجاح والاستمرار"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "What is Affiliate Marketing?"
+      },
+      {
+        "id": "s2",
+        "text": "How to Start as a Beginner?"
+      },
+      {
+        "id": "s3",
+        "text": "Best Promotion Methods"
+      },
+      {
+        "id": "s4",
+        "text": "Tips for Success"
+      }
+    ],
+    "related": [
+      95
+    ],
+    "content": "<h2 id='s1'>ما هو التسويق بالعمولة؟</h2><p>التسويق بالعمولة هو نموذج استثماري تقوم من خلاله بالترويج لمنتجات أو خدمات شركات أخرى، وتحصل على عمولة مقابل كل عملية بيع تتم من خلال رابط الترويج الخاص بك.</p><h2 id='s2'>كيف تبدأ كمرشح مبتدئ؟</h2><p>البداية تتطلب اختيار نيتش (تخصص) محدد تهتم به، ثم انضمام لبرامج الشركاء مثل أمازون أو نون للحصول على روابط المنتجات.</p><h2 id='s3'>أفضل طرق الترويج</h2><p>يمكنك الترويج للمنتجات عبر إنشاء مدونة شخصية، استخدام منصات التواصل الاجتماعي، أو بناء قائمة البريد الإلكتروني لجذب المهتمين.</p><h2 id='s4'>نصائح للنجاح والاستمرار</h2><p>لتحقيق أرباح مستدامة، يجب عليك تقديم محتوى صادق وفعال، واختيار منتجات ذات جودة عالية تفيد جمهورك المستهدف.</p>",
+    "contentEn": "<h2 id='s1'>What is Affiliate Marketing?</h2><p>Affiliate marketing is an investment model where you promote other companies' products or services and earn a commission for every sale made through your unique tracking link.</p><h2 id='s2'>How to Start as a Beginner?</h2><p>Starting requires choosing a specific niche you are passionate about, then joining affiliate programs like Amazon or ClickBank to get product links.</p><h2 id='s3'>Best Promotion Methods</h2><p>You can promote products by creating a personal blog, using social media platforms, or building an email list to attract interested buyers.</p><h2 id='s4'>Tips for Success</h2><p>To achieve sustainable profits, you must provide honest and valuable content while choosing high-quality products that benefit your target audience.</p>"
   }
 ];
 

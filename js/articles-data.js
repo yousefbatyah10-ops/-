@@ -1,6 +1,6 @@
 // Auto-generated articles data file
-// Last updated: 2026-12-23
-// Total articles: 239
+// Last updated: 2026-12-24
+// Total articles: 240
 // DO NOT EDIT MANUALLY - use scripts/generate-article.js to add new articles
 
 window.ARTICLES = [
@@ -17230,6 +17230,75 @@ window.ARTICLES = [
     ],
     "content": "<h2 id='s1'>أهمية التسعير الذكي</h2><p>يعد التسعير أحد أهم القرارات الحاسمة في نجاح أي مشروع تجاري، حيث يؤثر بشكل مباشر على حجم المبيعات وصورة العلامة التجارية في أذهان العملاء.</p><p>التسعير العشوائي قد يتسبب في خسائر فادحة، بينما التسعير المدروس يضمن تحقيق هامش ربح عادل مع الحفاظ على تنافسية عالية في السوق.</p><h2 id='s2'>تكلفة الإنتاج والتشغيل</h2><p>خطوتك الأولى تبدأ بحساب التكاليف الثابتة والمتغيرة بدقة، بما في ذلك المواد الخام، أجور العاملين، وتكاليف التسويق والشحن.</p><p>يجب ألا تقل أسعار منتجاتك عن تكلفة إنتاجها بأي حال من الأحوال لضمان استمرارية النشاط التجاري وتجنب تراكم الديون.</p><h2 id='s3'>دراسة المنافسين والسوق</h2><p>مراقبة أسعار المنافسين تمنحك مؤشراً واضحاً حول القيمة المقبولة لدى المستهلك، وتجنب وضع أسعار مبالغ فيها تبعد عنك العملاء.</p><p>حاول تق��يم ميزة استثنائية أو قيمة مضافة تبرر فرض سعر أعلى قليلاً مقارنة بالمنافسين في نفس القطاع.</p><h2 id='s4'>استراتيجيات التسعير الحديثة</h2><p>يمكنك استخدام استراتيجية التسعير النفسي مثل تحديد السعر بـ 99 بدلاً من 100، أو اعتماد تسعير الباقات والعروض الترويجية لزيادة حجم المبيعات.</p><p>راجع أسعار منتجاتك دورياً وقم بتحديثها بناءً على تغير تكاليف المعيشة واحتياجات السوق المستمرة.</p>",
     "contentEn": "<h2 id='s1'>The Importance of Smart Pricing</h2><p>Pricing is one of the most critical decisions for the success of any business, directly affecting sales volume and brand image.</p><p>Random pricing can lead to heavy losses, while well-studied pricing ensures a fair profit margin and high market competitiveness.</p><h2 id='s2'>Production and Operational Costs</h2><p>Your first step begins by accurately calculating fixed and variable costs, including raw materials, labor, marketing, and shipping.</p><p>Your product prices should never fall below production costs under any circumstances to ensure business continuity and avoid debt.</p><h2 id='s3'>Competitor and Market Analysis</h2><p>Monitoring competitor prices gives you a clear indicator of acceptable consumer value, avoiding excessive pricing that repels customers.</p><p>Try to offer an exceptional feature or added value that justifies a slightly higher price compared to competitors in the same sector.</p><h2 id='s4'>Modern Pricing Strategies</h2><p>You can use psychological pricing strategies such as ending prices in 99 instead of 100, or adopting bundles and promotions to increase sales.</p><p>Review your product prices periodically and update them based on changing living costs and continuous market needs.</p>"
+  },
+  {
+    "id": 240,
+    "slug": "early-retirement-an-achievable-dream",
+    "title": "التقاعد المبكر: حلم قابل للتحقيق",
+    "titleEn": "Early Retirement: An Achievable Dream",
+    "summary": "مقال يناقش كيفية تحقيق حلم التقاعد المبكر من خلال التخطيط المالي السليم والاستثمار بذكاء.",
+    "summaryEn": "An article discussing how to achieve the dream of early retirement through sound financial planning and smart investing.",
+    "excerpt": "تعرف على الخطوات العملية لتحقيق الاستقلال المالي والتقاعد المبكر بثقة.",
+    "excerptEn": "Learn the practical steps to achieve financial independence and early retirement with confidence.",
+    "category": "المالية الشخصية",
+    "categoryEn": "Personal Finance",
+    "categoryIcon": "🎯",
+    "author": "مروان العمودي",
+    "authorEn": "Marwan Al-Amoudi",
+    "authorInitial": "M",
+    "date": "24 ديسمبر 2026",
+    "dateEn": "December 24, 2026",
+    "dateISO": "2026-12-24",
+    "readTime": "9",
+    "views": "5448",
+    "emoji": "🎯",
+    "gradient": "linear-gradient(135deg,#1a0a00,#4a2800)",
+    "image": "images/article240.jpg",
+    "featured": false,
+    "breadcrumb": "المالية الشخصية",
+    "breadcrumbEn": "Personal Finance",
+    "breadcrumbHref": "index.html#strategies",
+    "toc": [
+      {
+        "id": "s1",
+        "text": "مفهوم التقاعد المبكر"
+      },
+      {
+        "id": "s2",
+        "text": "أهمية التخطيط المالي"
+      },
+      {
+        "id": "s3",
+        "text": "استراتيجيات الاستثمار الذكي"
+      },
+      {
+        "id": "s4",
+        "text": "قاعدة سحب الأموال"
+      }
+    ],
+    "tocEn": [
+      {
+        "id": "s1",
+        "text": "The Concept of Early Retirement"
+      },
+      {
+        "id": "s2",
+        "text": "The Importance of Financial Planning"
+      },
+      {
+        "id": "s3",
+        "text": "Smart Investment Strategies"
+      },
+      {
+        "id": "s4",
+        "text": "The Withdrawal Rule"
+      }
+    ],
+    "related": [
+      13
+    ],
+    "content": "<h2 id='s1'>مفهوم التقاعد المبكر</h2><p>التقاعد المبكر لم يعد مجرد حلم بعيد المدى، بل أصبح هدفاً قا��لاً للتحقيق لمن يمتلك الرؤية والإرادة. يعتمد هذا المفهوم على بناء ثروة كافية لتغطية نفقات المعيشة دون الحاجة للوظيفة التقليدية.</p><h2 id='s2'>أهمية التخطيط المالي</h2><p>يبدأ الطريق نحو التقاعد المبكر بوضع ميزانية دقيقة وتقليل النفقات غير الضرورية. توفير نسبة عالية من الدخل واستثمارها بانتظام هو المفتاح الرئيسي لتسريع وتيرة الاستقلال المالي.</p><h2 id='s3'>استراتيجيات الاستثمار الذكي</h2><p>للوصول إلى الحرية المالية، يجب استثمار الأموال في أصول تنمو بمرور الوقت مثل الأسهم ذات العائدات الموزعة والعقارات. التنوع في المحفظة الاستثمارية يحمي أموالك من تقلبات السوق ويضمن تدفقاً نقدياً مستداماً.</p><h2 id='s4'>قاعدة سحب الأموال</h2><p>تعتمد استدامة التقاعد المبكر على إدارة السحب السنوي للأموال بحيث لا يتجاوز ��وائد الاستثمار. الالتزام بقواعد الصرف الآمن يضمن بقاء مدخراتك تكفيك طوال حياتك دون خوف من النفاد.</p>",
+    "contentEn": "<h2 id='s1'>The Concept of Early Retirement</h2><p>Early retirement is no longer a distant dream, but an achievable goal for those with vision and willpower. This concept relies on building enough wealth to cover living expenses without the need for a traditional job.</p><h2 id='s2'>The Importance of Financial Planning</h2><p>The road to early retirement begins with budgeting accurately and reducing unnecessary expenses. Saving a high percentage of your income and investing it regularly is the key to accelerating financial independence.</p><h2 id='s3'>Smart Investment Strategies</h2><p>To reach financial freedom, funds must be invested in assets that grow over time, such as dividend-paying stocks and real estate. Diversifying your portfolio protects your money from market volatility and ensures sustainable cash flow.</p><h2 id='s4'>The Withdrawal Rule</h2><p>The sustainability of early retirement depends on managing annual withdrawals so they do not exceed investment returns. Adhering to safe spending rules ensures your savings last a lifetime without fear of depletion.</p>"
   }
 ];
 
